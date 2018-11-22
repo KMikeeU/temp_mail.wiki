@@ -1,21 +1,21 @@
 # Documentation
 You can refer to this documentation to get help on any Classes and Methods of this package. 
 
-## `Tempmail(self, address=None)`
+## `Client(self, address=None)`
 - *address* - str - A user specified address
 
-### `Tempmail().address`
+### `Client().address`
 The Email address associated with the object.
 
-### `Tempmail().recent`
+### `Client().recent`
 A list of all emails received by the address
 
-### `Tempmail().check(self)`
+### `Client().check(self)`
 Adds new Emails to the Tempmail().recent list
 
 returns a list of Email() objects
 
-### `Tempmail().checkloop(self, callback=lambda m: m, async=True)`
+### `Client().checkloop(self, callback=lambda m: m, async=True)`
 Checks for new emails periodically
 - *callback* - callable - A callable which will be called when a new email is received (an Email() object is passed as an argument)
 - *async* - bool - defines whether the checks should be performed in the background
